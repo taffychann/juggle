@@ -1,0 +1,6 @@
+[submodule "im-server"]
+	path = im-server
+	url = https://github.com/taffychann/im-server.git
+[submodule "jugglechat-server"]
+	path = jugglechat-server
+	url = https://github.com/taffychann/jugglechat-server.git
