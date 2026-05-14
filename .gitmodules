@@ -4,3 +4,6 @@
 [submodule "jugglechat-server"]
 	path = jugglechat-server
 	url = https://github.com/taffychann/jugglechat-server.git
+[submodule "jugglechat-web"]
+	path = jugglechat-web
+	url = https://github.com/taffychann/jugglechat-web.git
